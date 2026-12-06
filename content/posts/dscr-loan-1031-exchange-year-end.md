@@ -1,6 +1,7 @@
 ---
 title: "DSCR Loans for a 1031 Exchange: Year-End 2026 Timeline"
 date: 2026-10-27T07:15:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Selling a rental this fall? See how 1031 exchange deadlines work for late-2026 sales, why your tax filing date matters, and how a DSCR loan fits in."
 tags: ["dscr loan", "1031 exchange", "real estate investing", "rental property", "year-end tax planning"]
 keywords: ["dscr loan 1031 exchange", "1031 exchange deadline 2026", "1031 exchange 180 day rule tax return", "financing a 1031 exchange replacement property", "dscr loan for 1031"]
@@ -130,4 +131,4 @@ Coastal Funding Corporation (NMLS 103035) is a mortgage broker that offers DSCR 
 
 ---
 
-*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges as of the dates shown; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. This article is not tax advice. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges as of the dates shown; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. This article is not tax advice. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

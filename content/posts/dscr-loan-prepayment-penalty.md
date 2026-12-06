@@ -1,6 +1,7 @@
 ---
 title: "DSCR Loan Prepayment Penalties: How They Work in 2026"
 date: 2026-11-03T06:30:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "How DSCR loan prepayment penalties work: 5-4-3-2-1 and 3-2-1 step-downs, what triggers them, state limits, and how to match the term to your exit plan."
 tags: ["dscr loan", "prepayment penalty", "rental property", "investors", "exit strategy"]
 keywords: ["dscr loan prepayment penalty", "dscr prepayment penalty 5-4-3-2-1", "dscr loan no prepayment penalty", "investment property prepayment penalty", "dscr prepay buyout"]
@@ -81,7 +82,7 @@ Match the penalty to your most likely exit:
 
 Pricing differs by lender and market, so compare actual quotes. Ask for the same loan priced with a 5-year, 3-year, 1-year, and no prepay. Then compare the extra monthly interest with the penalty you'd likely pay at your planned exit.
 
-For context, Mortgage News Daily's 30-year fixed index for owner-occupied loans was 7.27% on November 2, 2026, and DSCR rates often run higher. Read our [DSCR loan rates guide](/posts/dscr-loan-rates-investors-2026/) to see what drives investor pricing. Lower leverage, stronger credit, and a higher DSCR can help offset the cost of a shorter prepay. Check the full [DSCR loan requirements](/posts/dscr-loan-requirements/) before you apply.
+For context, Mortgage News Daily's 30-year fixed index for owner-occupied loans stayed near recent highs in early November 2026, and DSCR rates often run higher. Read our [DSCR loan rates guide](/posts/dscr-loan-rates-investors-2026/) to see what drives investor pricing. Lower leverage, stronger credit, and a higher DSCR can help offset the cost of a shorter prepay. Check the full [DSCR loan requirements](/posts/dscr-loan-requirements/) before you apply.
 
 ## What Questions Should I Ask a DSCR Lender?
 

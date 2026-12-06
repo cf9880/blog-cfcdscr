@@ -1,6 +1,7 @@
 ---
 title: "DSCR Loan Reserves: How Much Cash to Save Before 2027"
 date: 2026-11-28T15:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "How much cash do DSCR lenders want in reserves? Typical ranges, what counts, how cash-out can help, and how to use year-end funds before your next rental."
 tags: ["dscr", "reserves", "investors", "rental property", "cash flow", "year-end planning"]
 keywords: ["dscr loan reserves", "how many months reserves dscr", "reserve requirements investment property", "dscr cash out reserves", "year end investor savings"]
@@ -35,7 +36,7 @@ When investors plan their next rental, they often focus on the down payment and 
 
 ## What Are DSCR Loan Reserves?
 
-**Reserves** are liquid assets you can show after paying your down payment and closing costs. Lenders measure them in months of **PITIA**: principal, interest, taxes, insurance and HOA dues on the property you're financing. If PITIA is $2,500 and the lender wants six months, you'd need $15,000 in reserves. *Illustrative only.*
+**Reserves** are liquid assets you can show after paying your down payment and closing costs. Lenders measure them in months of **PITIA**: principal, interest, taxes, insurance and HOA dues on the property you're financing. If the lender wants six months, you'd need six times the property's full monthly payment set aside in reserves. *Illustrative only.*
 
 Reserves show you can keep paying if a tenant leaves or a big repair comes up.
 
@@ -119,4 +120,4 @@ Call **(833) 457-6500** or visit [www.cfcdscr.com](https://www.cfcdscr.com/) to 
 
 ---
 
-*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

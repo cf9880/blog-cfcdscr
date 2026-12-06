@@ -1,6 +1,7 @@
 ---
 title: "DSCR Cash-Out Refinance: BRRRR and LLC Guide for Investors"
 date: 2026-10-22T13:30:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "How a DSCR cash-out refinance works for BRRRR investors: seasoning, after-repair value, typical LTV limits, LLC vesting, and a step-by-step example."
 tags: ["dscr", "cash-out refinance", "brrrr", "llc", "investment property"]
 keywords: ["DSCR cash-out refinance", "BRRRR refinance", "DSCR loan LLC", "cash-out refinance seasoning", "after repair value refinance"]
@@ -64,9 +65,9 @@ These numbers are made up to show the math. They're not quotes.
 - After-repair appraised value: **$280,000**
 - Market rent: **$2,300**
 
-At a 75% LTV, the max loan would be **$210,000**. If closing costs are $7,000, you'd get back about **$203,000**, more than you put in.
+At a 75% LTV, the max loan would be **$210,000**. Even after closing costs come out of the loan proceeds, you could get back about what you put in, or more.
 
-But the DSCR still has to work. If the new PITIA is $1,950, then $2,300 ÷ $1,950 = **1.18 DSCR**. If the payment were higher than the rent, the lender might cut the loan amount.
+But the DSCR still has to work. If the $2,300 rent covers the new full monthly payment (PITIA) with about 18% to spare, the DSCR is about **1.18**. If the payment were higher than the rent, the lender might cut the loan amount.
 
 Not sure how to run the ratio? See [How to Calculate DSCR](/posts/how-to-calculate-dscr/).
 
@@ -96,7 +97,7 @@ If you bought the property in your personal name, ask whether you can move title
 - **Prepayment penalties.** Many DSCR loans have them, often stepping down over a few years. Make sure the term fits your plan.
 - **Rate vs. cash.** Pulling more cash means a bigger payment and a lower DSCR.
 - **Reserves.** Lenders usually want several months of PITIA in the bank after closing.
-- **Market rates.** Freddie Mac's 30-year average was **7.32%** on October 22, 2026, versus **6.19%** a year earlier ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). DSCR pricing is separate, but higher rates mean bigger payments. See our [Fall 2026 DSCR rate update](/posts/dscr-loan-rates-investors-2026/).
+- **Market rates.** Freddie Mac's 30-year average in late October 2026 was well above where it stood a year earlier ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). DSCR pricing is separate, but higher rates mean bigger payments. See our [Fall 2026 DSCR rate update](/posts/dscr-loan-rates-investors-2026/).
 
 ## Refinance Your Rental With Coastal Funding
 

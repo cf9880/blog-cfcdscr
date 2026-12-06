@@ -1,6 +1,7 @@
 ---
 title: "Why Real Estate Investors Choose Coastal Funding DSCR Loans"
 date: 2026-11-15T07:15:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Why do real estate investors choose Coastal Funding DSCR loans? Compare rental-income programs in 40+ states, including LLC and 2- to 4-unit options."
 tags: ["DSCR", "real estate investors", "investment property", "rental property", "LLC", "portfolio"]
 keywords: ["why real estate investors choose Coastal Funding DSCR", "DSCR loan nationwide", "best DSCR mortgage broker", "DSCR loan for LLC", "investment property financing"]
@@ -58,7 +59,7 @@ Depending on the lender and the property, investors may use DSCR financing to:
 
 None of those paths is automatic. A vacant property, a condo, or a short-term rental can mean tighter terms. We will tell you what a typical program would need for that file, with the reminder that terms vary and are not a quote.
 
-Freddie Mac's 30-year conventional average was **7.11%** on November 12, 2026, the lowest level in seven weeks. That survey is for owner-occupied, conforming purchase loans, not DSCR pricing. Investor loans are typically priced higher. Use the weekly average as market context, then compare actual estimates.
+Freddie Mac's 30-year conventional average eased to its lowest level in seven weeks in mid-November 2026. That survey is for owner-occupied, conforming purchase loans, not DSCR pricing. Investor loans are typically priced higher. Use the weekly average as market context, then compare actual estimates.
 
 ## How Do I Get Started?
 

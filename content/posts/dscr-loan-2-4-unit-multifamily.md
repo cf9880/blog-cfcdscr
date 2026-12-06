@@ -1,6 +1,7 @@
 ---
 title: "DSCR Loans for 2-4 Unit Properties: Duplex to Fourplex"
 date: 2026-11-01T18:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "How DSCR loans work on duplexes, triplexes and fourplexes: typical down payments, how lenders count rent, a fourplex DSCR example and when 5+ units differ."
 tags: ["dscr loan", "multifamily", "duplex", "fourplex", "rental property", "investors"]
 keywords: ["dscr loan duplex", "dscr loan fourplex", "dscr loan 2-4 units", "small multifamily dscr loan", "dscr loan triplex"]
@@ -66,18 +67,12 @@ For the full checklist, read [DSCR loan requirements](/posts/dscr-loan-requireme
 
 ## What Does a Fourplex DSCR Example Look Like?
 
-Here's an illustration, not a quote. An investor buys a fourplex for $700,000 with 25% down:
+Here's an illustration, not a quote. An investor buys a fourplex for $700,000 with 25% down. The lender adds up the rent from all four units and compares it with the full monthly payment: principal and interest on the loan, plus property taxes and insurance (PITIA).
 
-| Item | Monthly amount |
-|---|---|
-| Loan: $525,000 at an illustrative 7.5%, 30 years (P&I) | About $3,671 |
-| Property taxes (example) | $700 |
-| Insurance (example) | $350 |
-| **Total PITIA** | **About $4,721** |
-| Rent: 4 units x $1,550 | $6,200 |
-| **DSCR** | **About 1.31** |
+- If the combined rent is about 31% more than PITIA, the DSCR is about **1.31**.
+- If rents come in roughly 20% lower than expected, the ratio could drop to about **1.06**.
 
-At 1.31, this property would meet many lenders' typical minimums. If rents were $1,250 per unit ($5,000 total), the ratio would drop to about 1.06. That might still qualify with some lenders, but often with a higher rate or larger down payment.
+At 1.31, this property would meet many lenders' typical minimums. At about 1.06, it might still qualify with some lenders, but often with tighter pricing or a larger down payment.
 
 ## How Do 2-4 Unit Loan Sizes Compare to Conforming Limits?
 

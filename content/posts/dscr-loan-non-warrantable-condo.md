@@ -1,6 +1,7 @@
 ---
 title: "DSCR Loans for Condos: Financing Non-Warrantable Units"
 date: 2026-11-24T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Can you use a DSCR loan for a condo? How non-warrantable condo rules work, why HOA dues change your DSCR, and a checklist before you buy a rental condo."
 tags: ["DSCR", "condo", "non-warrantable condo", "rental property", "HOA", "investment property"]
 keywords: ["dscr loan condo", "non-warrantable condo dscr loan", "dscr loan non-warrantable condo", "condotel financing dscr", "investment condo loan"]
@@ -57,19 +58,9 @@ Non-warrantable doesn't mean a bad investment. It means you'll need a lender tha
 
 ## How Do HOA Dues Change Your DSCR?
 
-HOA dues are often the biggest surprise for condo investors. Here's an illustrative example:
+HOA dues are often the biggest surprise for condo investors. Your full monthly payment (PITIA) includes principal and interest, property taxes, the HO-6 unit policy, and the HOA dues, so every dues increase lowers your ratio.
 
-| Monthly item | Amount |
-|---|---|
-| Principal and interest | $1,450 |
-| Property taxes | $250 |
-| HO-6 insurance (unit policy) | $100 |
-| HOA dues | $450 |
-| **Total PITIA** | **$2,250** |
-| Market rent | $2,300 |
-| **DSCR** | **1.02** |
-
-*Example is illustrative only, not a quote.* If the HOA raises dues by $150 a month, PITIA becomes $2,400, and the DSCR drops to about 0.96. That could change your rate, your down payment, or whether the loan works at all. Always ask for the current budget and any planned dues increases or special assessments.
+*Illustration only, not a quote.* Say a unit's market rent covers its PITIA with only about 2% to spare, a DSCR of about 1.02. If the HOA raises dues, PITIA can climb above the rent, and the DSCR could drop below 1.0, to about 0.96. That could change your rate, your down payment, or whether the loan works at all. Always ask for the current budget and any planned dues increases or special assessments.
 
 The appraiser's rent estimate matters too. See our guide to the [DSCR appraisal rent schedule (Form 1007)](/posts/dscr-appraisal-rent-schedule-form-1007/).
 

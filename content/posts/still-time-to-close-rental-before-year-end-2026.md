@@ -1,6 +1,7 @@
 ---
 title: "Still Time to Close on a Rental Property Before Year-End"
 date: 2026-11-15T07:30:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Still time to close on a rental before year-end 2026? Average closings take about 37 days, so a late-December DSCR close can work if you start now."
 tags: ["DSCR", "year-end", "rental property", "closing timeline", "1031 exchange", "investors"]
 keywords: ["still time to close on a rental before year-end", "close DSCR loan in December", "year-end rental property closing", "DSCR closing timeline 2026", "buy investment property before year-end"]
@@ -65,7 +66,7 @@ If you are already under contract, ask whether the current date still works. If 
 4. **Order insurance and gather leases or rental records now.**
 5. **Write a late-December closing date**, not one squeezed in before Thanksgiving.
 
-Freddie Mac's 30-year conventional average was **7.11%** on November 12, 2026. That is an owner-occupied, conforming figure, not DSCR pricing, which is typically higher.
+Freddie Mac's 30-year conventional average eased to a seven-week low in mid-November 2026. That is an owner-occupied, conforming benchmark, not DSCR pricing, which is typically higher.
 
 A year-end rental closing is a plan, not a guarantee. Starting now, and leaving room for rent schedules and holidays, is what makes the plan realistic.
 
@@ -103,4 +104,4 @@ Coastal Funding Corporation (NMLS 103035) is a mortgage broker that offers DSCR 
 
 ---
 
-*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. Closing timelines are national averages, not guarantees. This article is not tax advice. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. Closing timelines are national averages, not guarantees. This article is not tax advice. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

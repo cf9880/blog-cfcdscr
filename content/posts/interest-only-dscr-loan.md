@@ -1,6 +1,7 @@
 ---
 title: "Interest-Only DSCR Loans: Cash Flow, Ratio and Tradeoffs"
 date: 2026-11-05T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Interest-only DSCR loans can lower your payment and raise your ratio. See how they work, a worked example, the later payment jump and who they fit."
 tags: ["interest-only dscr loan", "dscr loan", "rental property financing", "cash flow", "real estate investors"]
 keywords: ["interest-only dscr loan", "interest only investment property loan", "dscr interest only calculation", "dscr loan payment", "interest only rental property mortgage"]
@@ -14,7 +15,7 @@ faq:
   - q: "Does interest-only improve my DSCR?"
     a: "Often, yes, if your lender calculates the ratio on the interest-only payment. A lower payment raises the ratio. In our example, the DSCR rose from 1.02 to 1.12 on the same rent. Some lenders use the fully amortizing payment instead."
   - q: "What happens when the interest-only period ends?"
-    a: "The full balance then amortizes over the remaining term, so the payment rises. On a $300,000 loan at 7.50%, the payment would rise from $1,875 interest-only to about $2,417 for the last 20 years of a 30-year loan."
+    a: "The full balance then amortizes over the remaining term, so the payment rises. On a 30-year loan with a 10-year interest-only period, the full balance is repaid over the last 20 years, so the new payment is higher than both the interest-only payment and the payment a fully amortizing loan would have had from day one."
   - q: "Are interest-only DSCR rates higher?"
     a: "They can be. Many lenders price interest-only options higher or require a higher credit score, a lower loan-to-value or more reserves. Terms vary, so compare quotes for both interest-only and fully amortizing options."
   - q: "Can I refinance before the interest-only period ends?"
@@ -23,7 +24,7 @@ faq:
 
 **An interest-only DSCR loan lets a real estate investor pay only interest for an initial period, often up to 10 years, before principal payments begin. The lower payment can raise your debt service coverage ratio (DSCR) and monthly cash flow. The tradeoff is that you build no equity through payments, and the payment rises when the interest-only period ends.**
 
-As investors plan for 2027, many are looking for ways to keep rentals cash-flowing while rates stay high. Mortgage News Daily's 30-year fixed average was 7.22% on November 4, 2026, and investor loans usually price above that. Here's how interest-only DSCR loans work, when they help, and what to watch for.
+As investors plan for 2027, many are looking for ways to keep rentals cash-flowing while rates stay high. Mortgage News Daily's 30-year fixed average stayed near recent highs in early November 2026, and investor loans usually price above that. Here's how interest-only DSCR loans work, when they help, and what to watch for.
 
 ## Key Takeaways
 
@@ -43,21 +44,21 @@ The [Consumer Financial Protection Bureau](https://www.consumerfinance.gov/ask-c
 
 DSCR is gross monthly rent divided by the property's monthly housing payment, called PITIA (principal, interest, taxes, insurance, and association dues). If you're new to the formula, see [how to calculate DSCR](/posts/how-to-calculate-dscr/).
 
-Here's an illustrative example with a $300,000 loan at a hypothetical 7.50% rate (not a quote), $2,600 in monthly rent, and $450 per month for taxes, insurance, and HOA:
+Here's how it works, in words (illustration only, not a quote). Take one rental with the same loan amount, rent, taxes, insurance and HOA dues, and compare two payment structures:
 
 | | Fully amortizing (30 years) | Interest-only (first 10 years) |
 |---|---|---|
-| Principal and interest | $2,097.64 | $1,875.00 |
-| Taxes, insurance, HOA | $450.00 | $450.00 |
-| Total PITIA | $2,547.64 | $2,325.00 |
-| DSCR ($2,600 rent) | 1.02 | 1.12 |
-| Monthly cash flow before other costs | About $52 | About $275 |
+| Monthly payment includes | Principal and interest | Interest only |
+| Taxes, insurance, HOA | Same | Same |
+| Total PITIA | Higher | Lower |
+| DSCR (same rent) | About 1.02 | About 1.12 |
+| Monthly cash flow before other costs | Thin | Noticeably more |
 
-The IO structure adds about $222 per month of cash flow in this example. For a lender that requires a 1.0 or 1.1 minimum ratio, that difference could decide whether the loan is approved.
+Because the interest-only payment leaves out principal, PITIA drops and the ratio rises. For a lender that requires a 1.0 or 1.1 minimum ratio, that difference could decide whether the loan is approved.
 
 ## What Happens When the Interest-Only Period Ends?
 
-In our example, after 10 years you would still owe the full $300,000. The loan then amortizes over the remaining 20 years, so principal and interest rise to about **$2,416.78 per month**. That's about $542 more than the IO payment, and about $319 more than the fully amortizing payment you could have had from day one.
+In our example, after 10 years you would still owe the full original loan balance. The loan then amortizes over the remaining 20 years, so the new principal-and-interest payment is **higher than the interest-only payment and higher than the fully amortizing payment** you could have had from day one, because the whole balance must be repaid in less time.
 
 Many investors plan ahead by:
 
@@ -99,7 +100,7 @@ Often, yes, if your lender calculates the ratio on the interest-only payment. A 
 
 ### What happens when the interest-only period ends?
 
-The full balance then amortizes over the remaining term, so the payment rises. On a $300,000 loan at 7.50%, the payment would rise from $1,875 interest-only to about $2,417 for the last 20 years of a 30-year loan.
+The full balance then amortizes over the remaining term, so the payment rises. On a 30-year loan with a 10-year interest-only period, the full balance is repaid over the last 20 years, so the new payment is higher than both the interest-only payment and the payment a fully amortizing loan would have had from day one.
 
 ### Are interest-only DSCR rates higher?
 

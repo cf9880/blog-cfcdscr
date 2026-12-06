@@ -1,6 +1,7 @@
 ---
 title: "How to Calculate DSCR: Rental Property Loan Examples"
 date: 2026-10-22T13:00:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Learn how to calculate DSCR for a rental property loan, step by step, with real-world style examples, ratio tiers, and ways to raise your DSCR."
 tags: ["dscr", "dscr calculation", "rental property", "investment property", "real estate investing"]
 keywords: ["how to calculate DSCR", "DSCR formula", "DSCR ratio for rental property", "DSCR loan calculator", "PITIA"]
@@ -68,33 +69,19 @@ Get real quotes, not guesses. Insurance and taxes can change a deal fast. Ask th
 
 ## DSCR Calculation Examples
 
-These are made-up examples to show the math, not quotes or offers.
+These are made-up examples to show the math in words, not quotes or offers.
 
 **Example 1: Single-family rental**
 
-- Market rent: **$2,100**
-- Principal and interest: $1,320
-- Taxes: $210
-- Insurance: $140
-- HOA: $0
-- **PITIA: $1,670**
-
-$2,100 ÷ $1,670 = **1.26 DSCR**. Rent covers the payment with about 26% to spare.
+Add principal, interest, taxes, insurance and any HOA dues to get the full monthly PITIA. If the market rent is about 26% more than that total, the DSCR is about **1.26**. Rent covers the payment with about 26% to spare.
 
 **Example 2: Same house, bigger insurance bill**
 
-If insurance jumps to $390 a month, PITIA becomes $1,920.
-
-$2,100 ÷ $1,920 = **1.09 DSCR**. Still above 1.0, but in a lower tier at many lenders.
+If the insurance premium jumps, PITIA rises while the rent stays the same. In this example, a big enough increase leaves the rent only about 9% above PITIA, a **1.09 DSCR**. Still above 1.0, but in a lower tier at many lenders.
 
 **Example 3: Duplex**
 
-- Unit A rent: $1,350
-- Unit B rent: $1,300
-- **Total rent: $2,650**
-- **PITIA: $2,400**
-
-$2,650 ÷ $2,400 = **1.10 DSCR**. On a 2-4 unit property, lenders add up the rent from all units.
+Add the rent from Unit A and Unit B. If the combined rent is about 10% more than the property's PITIA, the DSCR is about **1.10**. On a 2-4 unit property, lenders add up the rent from all units.
 
 ## What DSCR Do Lenders Want?
 
@@ -121,7 +108,7 @@ Compare that with a conventional loan. Fannie Mae's Selling Guide generally coun
 If your ratio is a little short, try these levers:
 
 1. **Put more down.** A smaller loan means a smaller payment.
-2. **Shop insurance.** Even $100 a month can move you up a tier.
+2. **Shop insurance.** Even a modest savings on the monthly premium can move you up a tier.
 3. **Check for interest-only options.** Some DSCR programs calculate the ratio on an interest-only payment. Availability varies.
 4. **Buy down the rate.** Paying points lowers the monthly payment.
 5. **Raise rent to market.** If the current lease is below market, a new lease can help, though many lenders still use the lower figure.
@@ -129,7 +116,7 @@ If your ratio is a little short, try these levers:
 
 ## Does DSCR Change With Today's Rates?
 
-Yes. Higher rates mean higher principal and interest, which lowers DSCR on the same rent. Freddie Mac's 30-year average was **7.32%** as of October 22, 2026, down from 7.40% a week earlier ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). DSCR loans are priced separately from those conventional averages, but the trend matters. For more, read our [Fall 2026 DSCR rates and rental market update](/posts/dscr-loan-rates-investors-2026/).
+Yes. Higher rates mean higher principal and interest, which lowers DSCR on the same rent. Freddie Mac's 30-year average eased slightly in late October 2026 from the week before ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). DSCR loans are priced separately from those conventional averages, but the trend matters. For more, read our [Fall 2026 DSCR rates and rental market update](/posts/dscr-loan-rates-investors-2026/).
 
 Short-term rental? The math works the same, but the rent number comes from a different place. See [DSCR loans for Airbnb and short-term rentals](/posts/dscr-loan-short-term-rental/).
 

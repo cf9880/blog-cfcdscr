@@ -1,6 +1,7 @@
 ---
 title: "Buying Rental Property in Winter: DSCR Investor Guide"
 date: 2026-10-26T20:35:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Is buying rental property in winter smart? See seller-motivation data, rent seasonality, year-end tax timing and how to close a DSCR loan by Dec. 31."
 tags: ["dscr", "real estate investing", "rental property", "winter home buying", "investment property loans", "year-end planning"]
 keywords: ["buying rental property in winter", "best time to buy investment property", "DSCR loan year-end closing", "rental property placed in service", "winter real estate investing"]
@@ -85,7 +86,7 @@ Many lenders use an existing lease or the appraiser's market rent estimate. Here
 
 A $250 swing in rent can move your ratio enough to change your pricing or down payment. Underwrite with **conservative** rent. Our guide on [how to calculate DSCR](/posts/how-to-calculate-dscr/) walks through the math.
 
-Rates feed the other half of the ratio. Mortgage News Daily's 30-year fixed index was **7.33%** on Oct. 26, 2026, and Freddie Mac's weekly average was **7.32%** on Oct. 22, versus 6.19% a year earlier ([Freddie Mac](https://www.freddiemac.com/pmms)). Those are conventional benchmarks, not DSCR rates, but they show the direction of the market. See our [DSCR rates update](/posts/dscr-loan-rates-investors-2026/) for more.
+Rates feed the other half of the ratio. In late October 2026, both Mortgage News Daily's daily index and Freddie Mac's weekly average showed 30-year rates easing a little but still well above year-earlier levels ([Freddie Mac](https://www.freddiemac.com/pmms)). Those are conventional benchmarks, not DSCR rates, but they show the direction of the market. See our [DSCR rates update](/posts/dscr-loan-rates-investors-2026/) for more.
 
 ## What Year-End Tax Timing Should Investors Know?
 
@@ -159,4 +160,4 @@ Coastal Funding Corporation (NMLS 103035) is a mortgage broker that offers DSCR 
 
 ---
 
-*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges as of the dates shown; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. This article is not tax advice. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges as of the dates shown; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. This article is not tax advice. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

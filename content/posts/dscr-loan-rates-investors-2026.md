@@ -1,6 +1,7 @@
 ---
 title: "DSCR Loan Rates and the Rental Market: Fall 2026 Update"
 date: 2026-10-22T13:40:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Fall 2026 update for DSCR investors: mortgage rates, national rent trends, investor buying share, and what higher rates mean for your DSCR."
 tags: ["dscr", "dscr loan rates", "rental market", "mortgage rates", "real estate investing"]
 keywords: ["DSCR loan rates 2026", "DSCR rates today", "rental market 2026", "investment property mortgage rates", "rent trends October 2026"]
@@ -10,7 +11,7 @@ image_alt: "Autumn street of brick rental fourplexes with a tablet showing a ris
 draft: false
 faq:
   - q: "What are DSCR loan rates today?"
-    a: "DSCR rates vary by lender, DSCR, credit, loan-to-value, and prepayment terms, so there's no single published average. For context, Freddie Mac's 30-year conventional average was 7.32% on October 22, 2026, and DSCR loans are usually priced differently than that benchmark."
+    a: "DSCR rates vary by lender, DSCR, credit, loan-to-value, and prepayment terms, so there's no single published average. For context, Freddie Mac's 30-year conventional average eased slightly in late October 2026 but stayed well above year-earlier levels, and DSCR loans are usually priced differently than that benchmark."
   - q: "Are DSCR loan rates higher than conventional rates?"
     a: "Often, yes. DSCR loans are non-QM investment loans, so they're usually priced above owner-occupied conforming loans. A strong DSCR, higher credit score, and larger down payment can help."
   - q: "Are rents going up or down in 2026?"
@@ -23,13 +24,13 @@ faq:
     a: "Call Coastal Funding Corporation (NMLS 103035) at (833) 457-6500 or visit www.cfcdscr.com. Pricing depends on your property, credit, and loan details."
 ---
 
-**DSCR loan rates don't have one published national average. They depend on your DSCR, credit, down payment, and prepayment terms. For context, Freddie Mac's 30-year conventional average was 7.32% on October 22, 2026. DSCR loans are non-QM investor loans and are usually priced differently than that benchmark.**
+**DSCR loan rates don't have one published national average. They depend on your DSCR, credit, down payment, and prepayment terms. For context, Freddie Mac's 30-year conventional average eased slightly in late October 2026 but stayed well above year-earlier levels. DSCR loans are non-QM investor loans and are usually priced differently than that benchmark.**
 
 Here's what investors should know about rates, rents, and buying activity this fall, and what it means for your DSCR.
 
 ## Key Takeaways
 
-- **Freddie Mac:** 30-year fixed averaged **7.32%** on Oct. 22, 2026, down from 7.40% a week earlier but up from **6.19%** a year ago.
+- **Freddie Mac:** The 30-year fixed average dipped in late October 2026 from the week before but stayed well above a year earlier.
 - **Rents are mixed:** Zillow shows asking rents **up 2.7%** year over year. Realtor.com and Apartment List both show **down 0.4%**.
 - **Investors are active:** NAR says investors and second-home buyers were **20%** of September sales, up from 15%.
 - **Higher rates lower DSCR** on the same rent. Run the numbers before you offer.
@@ -37,9 +38,9 @@ Here's what investors should know about rates, rents, and buying activity this f
 
 ## Where Are Mortgage Rates in Fall 2026?
 
-- **Freddie Mac PMMS (Oct. 22, 2026):** 30-year fixed **7.32%**, down from 7.40% the week before. A year ago it was 6.19%. The 15-year averaged **6.68%** ([Freddie Mac](https://www.freddiemac.com/pmms)).
-- **Mortgage News Daily:** Its daily index showed a top-tier 30-year fixed at about **7.30%** in its Oct. 22, 2026 update. MND said rates were holding near their lowest levels in nearly a month ([Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates)).
-- **September context:** Freddie Mac's 30-year average was 6.86% in September, up from 6.67% in August, as reported in [MND's existing home sales recap](https://www.mortgagenewsdaily.com/news/10162026-existing-home-sales-nar-inventory-prices-appr).
+- **Freddie Mac PMMS (Oct. 22, 2026):** The 30-year fixed average eased slightly from the week before but remained well above its level a year earlier. The 15-year average stayed below the 30-year ([Freddie Mac](https://www.freddiemac.com/pmms)).
+- **Mortgage News Daily:** In its Oct. 22, 2026 update, MND said rates were holding near their lowest levels in nearly a month ([Mortgage News Daily](https://www.mortgagenewsdaily.com/mortgage-rates)).
+- **September context:** Freddie Mac's 30-year average rose in September from August, as reported in [MND's existing home sales recap](https://www.mortgagenewsdaily.com/news/10162026-existing-home-sales-nar-inventory-prices-appr).
 
 **Important:** These benchmarks track **owner-occupied** loans. They are not DSCR rates and not quotes from Coastal Funding. Use them to understand the direction of the market.
 
@@ -80,16 +81,9 @@ More inventory and longer days on market (33 days) can give investors more room 
 
 ## How Do Higher Rates Change Your DSCR?
 
-Here's a simple example using a $300,000 loan, $2,600 rent, and $450 a month for taxes and insurance. The two rates are Freddie Mac's averages from a year ago and today, used only to show the math, not DSCR rate quotes.
+Here's how it works in words. Keep the loan amount, rent, taxes and insurance the same, and change only the interest rate. A higher rate raises principal and interest, so PITIA goes up while the rent stays put. In an illustration built on last year's lower rate environment versus this fall's higher one, the same rental's DSCR could slip from about 1.14 to about 1.04. That's an illustration only, not a quote.
 
-| | 6.19% rate | 7.32% rate |
-|---|---|---|
-| Principal & interest | $1,835 | $2,061 |
-| Taxes + insurance | $450 | $450 |
-| **PITIA** | **$2,285** | **$2,511** |
-| **DSCR** ($2,600 rent) | **1.14** | **1.04** |
-
-About $225 more a month cut the DSCR from 1.14 to 1.04. To get back above a higher ratio, an investor might put more down, negotiate a lower price, or look for a property with stronger rent. Learn the formula in [How to Calculate DSCR](/posts/how-to-calculate-dscr/).
+A rise like that can push a deal from comfortable to borderline. To get back above a higher ratio, an investor might put more down, negotiate a lower price, or look for a property with stronger rent. Learn the formula in [How to Calculate DSCR](/posts/how-to-calculate-dscr/).
 
 ## What Should DSCR Investors Do Now?
 

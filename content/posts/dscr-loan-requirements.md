@@ -1,6 +1,7 @@
 ---
 title: "DSCR Loan Requirements 2026: Credit, Down Payment, Reserves"
 date: 2026-10-26T16:35:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "DSCR loan requirements explained: typical credit scores, down payment, minimum DSCR, reserves, property types and documents investors need in 2026."
 tags: ["dscr", "dscr loan requirements", "real estate investing", "investment property loans", "rental property financing"]
 keywords: ["DSCR loan requirements", "DSCR loan credit score", "DSCR loan down payment", "DSCR loan reserves", "how to qualify for a DSCR loan"]
@@ -74,7 +75,7 @@ The most common target is **1.0 or higher**. Many lenders give their best pricin
 
 Some programs are more flexible. The October 2026 matrix above has **no minimum DSCR** for most property types (condos need 1.0), and the February 2026 matrix allows ratios down to **0.80** with a 700 score and 70% max LTV. Lower ratios almost always mean a higher rate, more down, or both.
 
-Today's rates matter here. Freddie Mac's 30-year fixed average was **7.32%** on Oct. 22, 2026, versus 6.19% a year earlier ([Freddie Mac](https://www.freddiemac.com/pmms)). DSCR loans are priced differently than that conventional benchmark, but higher rates raise PITIA and lower your DSCR on the same rent. For more, read our [fall 2026 DSCR rates update](/posts/dscr-loan-rates-investors-2026/).
+Today's rates matter here. Freddie Mac's 30-year fixed average in late October 2026 was well above where it stood a year earlier ([Freddie Mac](https://www.freddiemac.com/pmms)). DSCR loans are priced differently than that conventional benchmark, but higher rates raise PITIA and lower your DSCR on the same rent. For more, read our [fall 2026 DSCR rates update](/posts/dscr-loan-rates-investors-2026/).
 
 ## How Many Months of Reserves Do DSCR Lenders Require?
 
@@ -157,4 +158,4 @@ Coastal Funding Corporation (NMLS 103035) is a mortgage broker that offers DSCR 
 
 ---
 
-*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges and examples from third-party lender guidelines as of the dates shown; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges and examples from third-party lender guidelines as of the dates shown; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

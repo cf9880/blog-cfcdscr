@@ -1,6 +1,7 @@
 ---
 title: "Why Investor Realtors Refer DSCR Loans to Coastal Funding"
 date: 2026-11-15T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Why do investor Realtors refer DSCR loans to Coastal Funding? Agents get a broker who compares rental-income programs, LLC options, and nationwide lenders."
 tags: ["DSCR", "investor realtors", "real estate agents", "rental property", "1031 exchange", "LLC"]
 keywords: ["why investor Realtors refer DSCR loans", "DSCR lender for investor agents", "refer investors to Coastal Funding", "DSCR loan for realtors", "investment property mortgage broker"]
@@ -96,4 +97,4 @@ Coastal Funding Corporation (NMLS 103035) is a mortgage broker that offers DSCR 
 
 ---
 
-*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

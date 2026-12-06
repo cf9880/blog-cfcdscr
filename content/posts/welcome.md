@@ -1,6 +1,7 @@
 ---
 title: "Welcome to the Coastal Funding DSCR Blog"
 date: 2026-10-22T15:00:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Welcome to the Coastal Funding DSCR Blog: plain-English guides to DSCR loans for real estate investors who want to qualify on rental income."
 tags: ["dscr", "investment property", "real estate investing"]
 keywords: ["DSCR loan", "debt service coverage ratio", "investment property loan", "rental property financing"]
@@ -22,3 +23,5 @@ Welcome to the Coastal Funding DSCR Blog. This blog is all about **DSCR loans**:
 ## Talk to us
 
 Coastal Funding Corporation (NMLS 103035) offers DSCR investment-property loans nationwide. Call **[(833) 457-6500](tel:+18334576500)** or visit **[www.cfcdscr.com](https://www.cfcdscr.com/)**.
+
+*Coastal Funding Corporation | NMLS 103035. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

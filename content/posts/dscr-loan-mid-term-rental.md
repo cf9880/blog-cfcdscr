@@ -1,6 +1,7 @@
 ---
 title: "DSCR Loans for Mid-Term Rentals: Snowbirds & Travel Nurses"
 date: 2026-11-17T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Can a DSCR loan finance a mid-term rental? How lenders count 30-day furnished rent, DSCR math, winter snowbird demand, and what to check before you buy."
 tags: ["DSCR", "mid-term rental", "furnished rental", "travel nurses", "snowbirds", "rental property"]
 keywords: ["DSCR loan mid-term rental", "mid-term rental financing", "DSCR loan furnished rental", "30-day rental DSCR", "travel nurse rental investment loan"]
@@ -66,9 +67,8 @@ Because terms vary, run your numbers using long-term rent first. If the deal onl
 
 *These figures are for illustration only, not a quote or a market estimate.*
 
-- Monthly PITIA: $2,400
-- Long-term market rent on the appraisal: $2,300 → DSCR about 0.96
-- Documented furnished rent: $3,200 → DSCR about 1.33
+- Long-term market rent on the appraisal falls about 4% short of the full monthly payment (PITIA) → DSCR about 0.96
+- Documented furnished rent comes in about a third above PITIA → DSCR about 1.33
 
 The same property can look very different depending on which income the lender accepts. That is why lender selection matters.
 
@@ -80,7 +80,7 @@ Good local signals include major hospitals, military bases, large employers that
 
 ## How Do Today's Rates Affect the Math?
 
-Higher rates raise PITIA, which lowers DSCR. Mortgage News Daily's daily index showed **7.51%** for a top-tier 30-year fixed conventional scenario on November 16, 2026, and Freddie Mac's weekly average was **7.11%** on November 12, 2026. DSCR loans are priced differently from those conventional benchmarks, so treat them only as market context. Options like an [interest-only DSCR loan](/posts/interest-only-dscr-loan/) can lower the early payment, though they have trade-offs.
+Higher rates raise PITIA, which lowers DSCR. In mid-November 2026, Mortgage News Daily's daily index stayed near recent highs, while Freddie Mac's weekly average eased to a seven-week low. DSCR loans are priced differently from those conventional benchmarks, so treat them only as market context. Options like an [interest-only DSCR loan](/posts/interest-only-dscr-loan/) can lower the early payment, though they have trade-offs.
 
 ## What Should You Check Before Buying a Mid-Term Rental?
 

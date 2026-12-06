@@ -1,6 +1,7 @@
 ---
 title: "Rents Turn Positive: What It Means for DSCR Loans in 2027"
 date: 2026-12-03T06:30:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "U.S. rents rose 0.5% year over year in November 2026, per Apartment List. Here's what rising rents, vacancy and concessions mean for DSCR loan investors."
 tags: ["dscr loan", "rental market", "rent growth", "real estate investing", "rental income", "2027 planning"]
 keywords: ["rent growth dscr loan", "national rent report november 2026", "rental market 2027 investors", "dscr ratio rent increase", "apartment list rent report"]
@@ -61,13 +62,13 @@ The basic formula:
 
 **PITIA** is principal, interest, taxes, insurance and association dues. A DSCR of 1.00 means rent exactly covers the payment. Many lenders look for 1.00 or higher, and some programs allow lower ratios with tighter terms. Requirements vary by lender. See our step-by-step [guide to calculating DSCR](/posts/how-to-calculate-dscr/).
 
-Here's an illustration, using example numbers only:
+Here's an illustration, for example only:
 
-| Scenario | Monthly rent | PITIA | DSCR |
-| --- | --- | --- | --- |
-| Today | $2,000 | $1,850 | 1.08 |
-| Rent +3% | $2,060 | $1,850 | 1.11 |
-| Rent +3%, insurance +$100 | $2,060 | $1,950 | 1.06 |
+| Scenario | What changes | DSCR |
+| --- | --- | --- |
+| Today | Rent covers PITIA with about 8% to spare | 1.08 |
+| Rent +3% | Rent rises, PITIA stays the same | 1.11 |
+| Rent +3%, higher insurance | Rent rises, but a bigger insurance premium raises PITIA more | 1.06 |
 
 Even modest rent gains help, but rising taxes or insurance can cancel them out. Run your numbers both ways.
 
@@ -93,7 +94,7 @@ Practical steps:
 1. **Rerun DSCR on your current portfolio** with updated rents, taxes and insurance. A higher ratio could open cash-out or refinance options.
 2. **Underwrite new deals at today's rent,** not next year's hoped-for increase.
 3. **Check local data.** Look at local rent reports and talk to property managers in your target market.
-4. **Factor in rates.** As a market reference, Freddie Mac's 30-year fixed average for conventional owner-occupied loans was 7.21% on November 25, 2026 ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). DSCR loans are priced differently based on DSCR, credit, leverage and property type, so get a scenario quote.
+4. **Factor in rates.** As a market reference, Freddie Mac's 30-year fixed average for conventional owner-occupied loans stayed near recent highs in late November 2026 ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). DSCR loans are priced differently based on DSCR, credit, leverage and property type, so get a scenario quote.
 5. **Set goals.** Our [2027 investor goals guide](/posts/real-estate-investor-goals-2027/) can help you plan purchases and refinances.
 
 DSCR loans are for business-purpose investment properties only, not homes you live in.
@@ -134,4 +135,4 @@ Want to see how today's rents affect your next purchase or refinance? Call **(83
 
 ---
 
-*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

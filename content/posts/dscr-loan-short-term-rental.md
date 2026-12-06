@@ -1,6 +1,7 @@
 ---
 title: "DSCR Loan for Airbnb: Financing Short-Term Rentals"
 date: 2026-10-22T13:10:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Can you get a DSCR loan for an Airbnb or VRBO? How lenders count short-term rental income, typical requirements, and what 2026 STR data shows."
 tags: ["dscr", "short-term rental", "airbnb", "vacation rental", "investment property"]
 keywords: ["DSCR loan for Airbnb", "short-term rental DSCR loan", "DSCR loan vacation rental", "Airbnb mortgage", "STR financing"]
@@ -58,9 +59,7 @@ These numbers are made up to show the math.
 
 - Projected yearly STR revenue: **$48,000** → $4,000 a month
 - Lender expense factor of 20% (example only) → **$3,200** qualifying income
-- PITIA: **$2,600**
-
-$3,200 ÷ $2,600 = **1.23 DSCR**.
+- If that qualifying income is about 23% more than the full monthly payment (PITIA), the DSCR is about **1.23**.
 
 If that same lender used long-term rent of $2,300 instead, the ratio would be $2,300 ÷ $2,600 = **0.88**. Same house, very different result.
 

@@ -1,6 +1,7 @@
 ---
 title: "Holiday Short-Term Rental Hosting: A DSCR Investor's Guide"
 date: 2026-11-27T12:30:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Hosting holiday guests in a short-term rental? Tips on pricing, house rules, safety and reviews, plus how DSCR lenders look at seasonal STR income."
 tags: ["short-term rental", "dscr", "holiday hosting", "vacation rental", "airbnb", "rental income"]
 keywords: ["holiday short term rental tips", "dscr loan short term rental income", "airbnb holiday hosting", "vacation rental winter season", "str investor guide"]
@@ -126,4 +127,4 @@ Call **(833) 457-6500** or visit [www.cfcdscr.com](https://www.cfcdscr.com/) to 
 
 ---
 
-*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

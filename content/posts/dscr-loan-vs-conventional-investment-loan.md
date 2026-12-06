@@ -1,6 +1,7 @@
 ---
 title: "DSCR Loan vs Conventional Investment Loan: 2027 Guide"
 date: 2026-12-01T06:55:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "DSCR loan vs conventional investment property loan: compare down payment, income documents, property limits and 2027 loan limits to plan your next rental."
 tags: ["dscr loan", "conventional loan", "investment property", "rental property financing", "2027 planning", "real estate investing"]
 keywords: ["dscr loan vs conventional loan", "investment property loan options", "conventional investment property down payment", "dscr loan pros and cons", "2027 investment property loan limits"]
@@ -91,7 +92,7 @@ Our full [DSCR loan requirements guide](/posts/dscr-loan-requirements/) has more
 
 ## What Is the Rate Environment Heading Into 2027?
 
-Investment loans price off the same bond markets as home loans. Freddie Mac's 30-year owner-occupied average was **7.21% on November 25, 2026**, and the Federal Reserve meets December 8-9. DSCR and investment-property rates typically run higher than that owner-occupied benchmark, so run your numbers at a realistic rate and stress-test the DSCR if rates or insurance move.
+Investment loans price off the same bond markets as home loans. Freddie Mac's 30-year owner-occupied average stayed near recent highs in late November 2026, and the Federal Reserve meets December 8-9. DSCR and investment-property rates typically run higher than that owner-occupied benchmark, so run your numbers at a realistic rate and stress-test the DSCR if rates or insurance move.
 
 ## A Simple Way to Decide
 
@@ -136,4 +137,4 @@ Not sure which loan fits your next deal? Call **(833) 457-6500** or visit [www.c
 
 ---
 
-*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

@@ -1,7 +1,7 @@
 ---
 title: "Best DSCR Lenders in 2026? How Investors Choose (Checklist)"
 date: 2026-10-22T15:30:00-05:00
-lastmod: 2026-10-22T15:30:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Searching for the best DSCR lenders? Use this investor checklist to compare DSCR loan terms, rates, prepayment options and closing speed before you choose."
 tags: ["best dscr lenders", "dscr lender", "dscr loan lenders near me", "how to choose a dscr lender", "dscr loan broker", "investment property loan", "rental property mortgage", "dscr refinance"]
 author: "Coastal Funding Corporation — DSCR"
@@ -36,7 +36,7 @@ Whether you're buying your first long-term rental, scaling a short-term rental p
 - **There's no single "best" DSCR lender.** The right fit depends on your DSCR, credit, leverage, and property type.
 - **Compare apples to apples:** same loan amount, LTV, prepay term, and lock period.
 - **Prepayment penalties matter** as much as the rate if you might sell or refinance.
-- **Benchmark:** Freddie Mac's 30-year conventional average was **7.32%** on Oct. 22, 2026. DSCR loans are priced differently.
+- **Benchmark:** Freddie Mac's weekly 30-year conventional average eased slightly in late October 2026 but stayed well above year-earlier levels. DSCR loans are priced differently.
 - **Investors are active:** NAR says investors and second-home buyers were **20%** of September 2026 existing-home sales, up from 15%.
 
 ## What makes the best DSCR lender?
@@ -87,7 +87,7 @@ Here's what we aim to deliver on every DSCR loan:
 
 ## DSCR market snapshot (fall 2026)
 
-- **Rates:** Freddie Mac's 30-year average was **7.32%** on Oct. 22, 2026, versus 7.40% a week earlier and 6.19% a year ago ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). DSCR pricing depends on DSCR, credit, LTV, and prepayment terms. More in [DSCR Loan Rates for Investors in 2026](/posts/dscr-loan-rates-investors-2026/).
+- **Rates:** Freddie Mac's 30-year average eased slightly in late October 2026 but remained well above where it stood a year earlier ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). DSCR pricing depends on DSCR, credit, LTV, and prepayment terms. More in [DSCR Loan Rates for Investors in 2026](/posts/dscr-loan-rates-investors-2026/).
 - **Rents are mixed:** Zillow's typical asking rent was up 2.7% year over year in September 2026, while Realtor.com and Apartment List each showed rents down 0.4%.
 - **Investor demand:** NAR reported investors and second-home buyers made up 20% of September 2026 existing-home sales, up from 15% a year earlier.
 

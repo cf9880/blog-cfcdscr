@@ -1,6 +1,7 @@
 ---
 title: "DSCR Appraisal Rent Schedule: How Form 1007 Sets Your Rent"
 date: 2026-11-10T06:45:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "How does a DSCR appraisal set rent? Learn how Form 1007 and Form 1025 rent schedules work, lease vs. market rent and what to do if the rent comes in low."
 tags: ["dscr", "dscr appraisal", "form 1007", "rental income", "investment property"]
 keywords: ["dscr appraisal rent schedule", "form 1007 rent schedule", "dscr market rent", "form 1025 appraisal", "dscr loan appraisal"]
@@ -66,19 +67,13 @@ These are typical practices as of November 2026, not Coastal Funding program ter
 
 ## Why Does the Rent Number Matter So Much?
 
-Here's an illustrative example. It is not a quote:
+Here's an illustration in words, not a quote. Picture one rental with a fixed full monthly payment (PITIA). The payment doesn't change, but the rent the lender accepts does:
 
-- Purchase price: $300,000 with 25% down
-- Loan: $225,000, 30-year fixed at a hypothetical 7.75%
-- Principal and interest: about $1,612
-- Taxes $300 and insurance $150 per month
-- **Total PITIA: about $2,062**
-
-| Rent used by lender | DSCR |
-|---|---|
-| Appraiser market rent of $2,100 | About 1.02 |
-| Documented lease of $2,300 | About 1.12 |
-| Low market rent of $1,900 | About 0.92 |
+| Rent used by lender | Compared with the payment | DSCR |
+|---|---|---|
+| Appraiser's market rent | Just covers it, with about 2% to spare | About 1.02 |
+| Documented lease, a bit higher | Covers it with about 12% to spare | About 1.12 |
+| Low market-rent estimate | Falls about 8% short | About 0.92 |
 
 A swing of $200 in rent moves the ratio by about 0.10. Many lenders price better at 1.00 or 1.25 and above, and some allow ratios below 1.00 with more down or higher pricing. To run your own numbers, see [how to calculate DSCR](/posts/how-to-calculate-dscr/).
 
@@ -105,7 +100,7 @@ Our [DSCR loan requirements guide](/posts/dscr-loan-requirements/) covers typica
 
 ## Where Do Rates Stand for Investors?
 
-DSCR rates are priced by each lender and are usually higher than owner-occupied rates. For context, Freddie Mac's 30-year fixed average for owner-occupied conventional loans was 7.18% on November 5, 2026, its third weekly decline in a row.
+DSCR rates are priced by each lender and are usually higher than owner-occupied rates. For context, Freddie Mac's 30-year fixed average for owner-occupied conventional loans eased for a third straight week in early November 2026.
 
 ## Frequently Asked Questions
 

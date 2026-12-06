@@ -1,6 +1,7 @@
 ---
 title: "DSCR Loan for First-Time Investors: A 2026 Starter Guide"
 date: 2026-11-19T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Can a first-time investor get a DSCR loan? How DSCR qualifying works, what new investors need, a sample deal, and the October 2026 rent data to know."
 tags: ["dscr", "first-time investor", "rental property", "real estate investing", "investment property loans"]
 keywords: ["DSCR loan first-time investor", "first-time investor DSCR loan requirements", "DSCR loan no experience", "how to buy first rental property 2026", "DSCR loan for beginners"]
@@ -62,10 +63,9 @@ This is a **hypothetical** example to show the math, not a quote:
 
 - Purchase price: $300,000
 - Down payment: 25% ($75,000), loan of $225,000
-- Market rent from the appraiser's rent schedule: $2,300 a month
-- Estimated PITIA: $2,050 a month
+- Market rent from the appraiser's rent schedule comes in about 12% above the estimated full monthly payment (PITIA)
 
-DSCR = $2,300 ÷ $2,050 = **1.12**. Rent covers the payment with some room to spare, which many lenders look for. The appraiser's **rent schedule** (often Fannie Mae Form 1007) sets the rent the lender will use; see our post on the [DSCR appraisal rent schedule](/posts/dscr-appraisal-rent-schedule-form-1007/).
+DSCR = rent ÷ PITIA = about **1.12**. Rent covers the payment with some room to spare, which many lenders look for. The appraiser's **rent schedule** (often Fannie Mae Form 1007) sets the rent the lender will use; see our post on the [DSCR appraisal rent schedule](/posts/dscr-appraisal-rent-schedule-form-1007/).
 
 ## What Does the Rental Market Look Like Right Now?
 
@@ -81,7 +81,7 @@ What it means for a first-time investor: national rent growth is slow and vacanc
 
 ## What About Interest Rates?
 
-DSCR rates are set by each lender and are usually higher than owner-occupied loan rates. For context, Freddie Mac's 30-year average for owner-occupied conventional loans was 7.11% on November 12, 2026, and Mortgage News Daily's daily index was 7.46% on November 18, 2026. Your DSCR rate will depend on your credit, down payment, DSCR, loan size and any prepayment penalty option.
+DSCR rates are set by each lender and are usually higher than owner-occupied loan rates. For context, Freddie Mac's weekly average for owner-occupied conventional loans eased to a seven-week low in mid-November 2026, while Mortgage News Daily's daily index stayed near recent highs. Your DSCR rate will depend on your credit, down payment, DSCR, loan size and any prepayment penalty option.
 
 ## How to Prepare for Your First DSCR Loan
 

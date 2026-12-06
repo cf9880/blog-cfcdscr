@@ -1,6 +1,7 @@
 ---
 title: "2027 Real Estate Investor Goals: A DSCR Planning Guide"
 date: 2026-11-28T11:30:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Set 2027 real estate investor goals with this DSCR planning guide: review your portfolio, stress-test cash flow, plan financing and use 2027 rate forecasts."
 tags: ["real estate investing", "dscr", "2027 goals", "portfolio planning", "rental property", "investors"]
 keywords: ["real estate investor goals 2027", "dscr loan planning", "rental portfolio review", "investment property financing 2027", "2027 mortgage rate forecast investors"]
@@ -14,21 +15,21 @@ faq:
   - q: "How do I calculate DSCR on my rental?"
     a: "Divide the property's monthly rent by its monthly PITIA payment: principal, interest, taxes, insurance and HOA dues. A result of 1.0 means rent exactly covers the payment."
   - q: "What are mortgage rates expected to be in 2027?"
-    a: "Fannie Mae's November 2026 forecast projects a 7.2% average 30-year fixed rate in 2027, and the MBA expects 7.2% easing to 7.1% by late 2027. Investment-property rates usually run higher."
+    a: "Fannie Mae's November 2026 forecast expects 30-year fixed rates in 2027 to stay close to today's levels, and the MBA expects only a slight easing by late 2027. Investment-property rates usually run higher."
   - q: "Should I refinance my rental property in 2027?"
     a: "It depends on your rate, equity, prepayment penalty and goals. Run the numbers and compare the cost against the benefit."
   - q: "What do DSCR lenders typically require?"
     a: "Typical industry ranges include credit scores starting at 620 to 660, 20% to 25% down, a DSCR of 1.0 or higher and 3 to 6 months of reserves. Terms vary by lender."
 ---
 
-**Good 2027 goals for real estate investors start with a portfolio review: check each property's DSCR, cash flow and equity, then decide whether to buy, refinance, sell or hold. With Fannie Mae and the MBA forecasting rates near 7.2% in 2027, plan deals that work at today's rates instead of counting on big drops.**
+**Good 2027 goals for real estate investors start with a portfolio review: check each property's DSCR, cash flow and equity, then decide whether to buy, refinance, sell or hold. With Fannie Mae and the MBA forecasting rates close to today's levels in 2027, plan deals that work at today's rates instead of counting on big drops.**
 
 The new year is the perfect time to step back from day-to-day landlording and look at the big picture. Here's a simple planning guide to set clear investing goals for 2027 and line up financing before the spring market.
 
 ## Key Takeaways
 
 - **Know your numbers:** Calculate DSCR, cash flow and equity for every property.
-- **Plan for flat rates:** Fannie Mae's November 2026 forecast projects a 7.2% average 30-year fixed rate in 2027, and the MBA sees 7.2% easing to 7.1% by late 2027. Investment-property and DSCR rates usually run higher.
+- **Plan for flat rates:** Fannie Mae's November 2026 forecast expects 30-year fixed rates in 2027 to stay close to today's levels, and the MBA sees only a slight easing by late 2027. Investment-property and DSCR rates usually run higher.
 - **Pick a strategy per property:** Hold, refinance, sell or exchange.
 - **Line up financing early** so you can act when a deal appears.
 
@@ -84,7 +85,7 @@ Gather leases, rent rolls, entity documents and insurance policies now. Our [DSC
 
 ## What Does the 2027 Market Look Like?
 
-Forecasts are not guarantees, but both Fannie Mae and the MBA expect 2027 mortgage rates close to today's levels. Freddie Mac's 30-year average was 7.21% on November 25, 2026. For investors, that means buying deals that cash-flow at current rates and treating any rate drop as a bonus, with a possible refinance later.
+Forecasts are not guarantees, but both Fannie Mae and the MBA expect 2027 mortgage rates close to today's levels. Freddie Mac's weekly 30-year average stayed near recent highs in late November 2026. For investors, that means buying deals that cash-flow at current rates and treating any rate drop as a bonus, with a possible refinance later.
 
 ## Frequently Asked Questions
 
@@ -98,7 +99,7 @@ Divide the property's monthly rent by its monthly PITIA payment: principal, inte
 
 ### What are mortgage rates expected to be in 2027?
 
-Fannie Mae's November 2026 forecast projects a 7.2% average 30-year fixed rate in 2027, and the MBA expects 7.2% easing to 7.1% by late 2027. Investment-property rates usually run higher.
+Fannie Mae's November 2026 forecast expects 30-year fixed rates in 2027 to stay close to today's levels, and the MBA expects only a slight easing by late 2027. Investment-property rates usually run higher.
 
 ### Should I refinance my rental property in 2027?
 
@@ -120,4 +121,4 @@ Call **(833) 457-6500** or visit [www.cfcdscr.com](https://www.cfcdscr.com/) to 
 
 ---
 
-*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

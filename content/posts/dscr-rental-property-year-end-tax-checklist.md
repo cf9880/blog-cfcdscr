@@ -1,6 +1,7 @@
 ---
 title: "Year-End Tax Checklist for DSCR Rental Investors (2026)"
 date: 2026-11-26T07:00:00-06:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "Year-end tax checklist for DSCR rental investors: Form 1098, mortgage interest, points, loan costs and depreciation records to gather, per IRS Pub. 527."
 tags: ["dscr loan", "rental property taxes", "year-end tax planning", "real estate investing", "depreciation", "rental property"]
 keywords: ["dscr loan year end tax checklist", "rental property mortgage interest deduction", "points on rental property loan", "rental property depreciation 27.5 years", "form 1098 rental property"]
@@ -93,7 +94,7 @@ It depends. Closing in 2026 versus 2027 can change your placed-in-service date, 
 
 ### What about rates going into 2027?
 
-Rate forecasts point to a fairly steady 2027. The Mortgage Bankers Association's November 17, 2026 forecast puts the 30-year fixed rate at 7.2% for most of 2027 and 7.1% in the fourth quarter. DSCR loans are priced differently from those conforming averages, so get a quote for your specific property and DSCR.
+Rate forecasts point to a fairly steady 2027. The Mortgage Bankers Association's November 17, 2026 forecast expects the 30-year fixed rate to stay close to current levels for most of 2027, easing only slightly late in the year. DSCR loans are priced differently from those conforming averages, so get a quote for your specific property and DSCR.
 
 ## Year-End Checklist: Quick Version
 
@@ -141,4 +142,4 @@ Coastal Funding compares DSCR loan options from multiple lenders for investors n
 
 ---
 
-*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. This article is not tax advice. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*
+*Coastal Funding Corporation | NMLS 103035 | 534 S. Navy Blvd, Pensacola, FL 32507 | (833) 457-6500 | www.cfcdscr.com. Equal Housing Opportunity. This is not a commitment to lend. All loans are subject to credit approval, underwriting guidelines, and property eligibility. Rates, terms, and programs are subject to change without notice. DSCR program terms described here are typical industry ranges; they vary by lender and are not Coastal Funding program terms. DSCR loans are for business-purpose investment properties only, not owner-occupied homes. This article is not tax advice. General information only, not a quote or offer of credit from Coastal Funding Corporation. Verify our license at [NMLS Consumer Access](https://www.nmlsconsumeraccess.org/).*

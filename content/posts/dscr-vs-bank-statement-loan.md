@@ -1,6 +1,7 @@
 ---
 title: "DSCR vs. Bank Statement vs. Conventional Investor Loans"
 date: 2026-10-22T13:20:00-05:00
+lastmod: 2026-12-06T13:00:00-06:00
 description: "DSCR vs. bank statement loan vs. conventional: compare how each qualifies investors, typical down payments, documents, and which fits your rental."
 tags: ["dscr", "bank statement loan", "conventional loan", "investment property", "self-employed"]
 keywords: ["DSCR vs bank statement loan", "DSCR vs conventional loan", "investment property loan options", "non-QM investor loan", "self-employed investor mortgage"]
@@ -98,7 +99,7 @@ Yes, and many investors do. A common path looks like this:
 
 ## What About Today's Rates?
 
-Rates affect all three. Freddie Mac's 30-year conventional average was **7.32%** on October 22, 2026 ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). That survey tracks owner-occupied conforming loans, so investor loans, especially non-QM DSCR and bank statement loans, are usually priced differently. See our [Fall 2026 DSCR rate and rental market update](/posts/dscr-loan-rates-investors-2026/) for context.
+Rates affect all three. Freddie Mac's 30-year conventional average eased slightly in late October 2026 but stayed well above year-earlier levels ([Freddie Mac PMMS](https://www.freddiemac.com/pmms)). That survey tracks owner-occupied conforming loans, so investor loans, especially non-QM DSCR and bank statement loans, are usually priced differently. See our [Fall 2026 DSCR rate and rental market update](/posts/dscr-loan-rates-investors-2026/) for context.
 
 ## Compare Your Options With Coastal Funding
 
