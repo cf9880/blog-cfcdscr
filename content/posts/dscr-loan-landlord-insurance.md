@@ -112,7 +112,7 @@ Yes. The policy should name the LLC as the insured, and the lender should be lis
 
 ## Run Your DSCR With Real Insurance Numbers
 
-Want to see how an insurance quote changes your ratio? Call Coastal Funding Corporation at **(833) 457-6500** or visit [www.cfcdscr.com](https://www.cfcdscr.com). We compare DSCR loan options from multiple lenders for investors nationwide and can share lender insurance requirements before you make an offer.
+Want to see how an insurance quote changes your ratio? Call Coastal Funding Corporation at **(833) 457-6500** or see our [DSCR loan details](https://www.cfcdscr.com/dscr-loans). We compare DSCR loan options from multiple lenders for investors nationwide and can share lender insurance requirements before you make an offer.
 
 **About Coastal Funding Corporation:** Coastal Funding Corporation (NMLS 103035) is a mortgage broker headquartered at 534 S. Navy Blvd, Pensacola, FL 32507, offering DSCR investment-property loans nationwide.
 

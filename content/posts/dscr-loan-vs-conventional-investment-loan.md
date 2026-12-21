@@ -129,7 +129,7 @@ No. DSCR loans are business-purpose loans for non-owner-occupied investment prop
 
 ## Compare DSCR and Conventional Options for Your Next Rental
 
-Not sure which loan fits your next deal? Call **(833) 457-6500** or visit [www.cfcdscr.com](https://www.cfcdscr.com/). Coastal Funding is a mortgage broker that compares DSCR loan options from multiple lenders for investors nationwide, and we can help you weigh them against agency financing before you write an offer.
+Not sure which loan fits your next deal? Call **(833) 457-6500** or see our [DSCR loan details](https://www.cfcdscr.com/dscr-loans). Coastal Funding is a mortgage broker that compares DSCR loan options from multiple lenders for investors nationwide, and we can help you weigh them against agency financing before you write an offer.
 
 **About Coastal Funding Corporation:** Coastal Funding Corporation (NMLS 103035) is a mortgage broker headquartered at 534 S. Navy Blvd, Pensacola, FL 32507, offering DSCR investment-property loans nationwide.
 

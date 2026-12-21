@@ -116,7 +116,7 @@ Call Coastal Funding at (833) 457-6500 or visit www.cfcdscr.com. We offer DSCR i
 
 ## Run Your Mid-Term Rental Numbers With Us
 
-Call **(833) 457-6500** or visit **[www.cfcdscr.com](https://www.cfcdscr.com/)**. We are available 9am to 9pm, 7 days a week, to review a property and compare DSCR options from multiple lenders.
+Call **(833) 457-6500** or see our **[DSCR loan details](https://www.cfcdscr.com/dscr-loans)**. We are available 9am to 9pm, 7 days a week, to review a property and compare DSCR options from multiple lenders.
 
 ## About Coastal Funding Corporation — DSCR
 

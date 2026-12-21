@@ -126,7 +126,7 @@ The appraiser compares the property with similar rentals, usually at least three
 
 ## Get Your DSCR Numbers Before the Appraisal
 
-Call Coastal Funding Corporation at **[(833) 457-6500](tel:+18334576500)** or visit **[www.cfcdscr.com](https://www.cfcdscr.com/)**. We're available 9 a.m. to 9 p.m., seven days a week. We'll compare DSCR programs from multiple lenders, explain which rent each one uses, and help you plan for the appraisal. DSCR loans are available nationwide.
+Call Coastal Funding Corporation at **[(833) 457-6500](tel:+18334576500)** or see our **[DSCR loan details](https://www.cfcdscr.com/dscr-loans)**. We're available 9 a.m. to 9 p.m., seven days a week. We'll compare DSCR programs from multiple lenders, explain which rent each one uses, and help you plan for the appraisal. DSCR loans are available nationwide.
 
 ## About Coastal Funding Corporation
 

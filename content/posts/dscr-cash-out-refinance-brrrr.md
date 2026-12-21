@@ -103,7 +103,7 @@ If you bought the property in your personal name, ask whether you can move title
 
 Coastal Funding Corporation (NMLS 103035) offers **DSCR investment-property loans nationwide**, and we can review cash-out refinance options for your rental. As a broker, we compare lenders' seasoning, LTV, and LLC rules so you can find the right fit for your next BRRRR.
 
-**Call [(833) 457-6500](tel:+18334576500)** or visit **[www.cfcdscr.com](https://www.cfcdscr.com/)**.
+**Call [(833) 457-6500](tel:+18334576500)** or see our **[DSCR loan details](https://www.cfcdscr.com/dscr-loans)**.
 
 ## About Coastal Funding Corporation
 

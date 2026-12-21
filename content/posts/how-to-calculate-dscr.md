@@ -124,7 +124,7 @@ Short-term rental? The math works the same, but the rent number comes from a dif
 
 Coastal Funding Corporation (NMLS 103035) offers **DSCR investment-property loans nationwide**. Send us the address, expected rent, and your purchase price, and we'll help you see where your ratio lands and which programs fit.
 
-**Call [(833) 457-6500](tel:+18334576500)** or visit **[www.cfcdscr.com](https://www.cfcdscr.com/)**.
+**Call [(833) 457-6500](tel:+18334576500)** or see our **[DSCR loan details](https://www.cfcdscr.com/dscr-loans)**.
 
 ## About Coastal Funding Corporation
 

@@ -116,7 +116,7 @@ Prepayment penalties on rental property loans may be deductible, but the treatme
 
 ## Compare DSCR Prepay Options Side by Side
 
-Call Coastal Funding Corporation at **[(833) 457-6500](tel:+18334576500)** or visit **[www.cfcdscr.com](https://www.cfcdscr.com/)**. We're available 9 a.m. to 9 p.m., seven days a week, and can price your DSCR loan with different prepayment terms from multiple lenders. DSCR loans are available nationwide.
+Call Coastal Funding Corporation at **[(833) 457-6500](tel:+18334576500)** or see our **[DSCR loan details](https://www.cfcdscr.com/dscr-loans)**. We're available 9 a.m. to 9 p.m., seven days a week, and can price your DSCR loan with different prepayment terms from multiple lenders. DSCR loans are available nationwide.
 
 ## About Coastal Funding Corporation
 

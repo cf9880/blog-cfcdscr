@@ -106,7 +106,7 @@ Already own an STR and want to pull cash out for the next one? Read our [DSCR ca
 
 Coastal Funding Corporation (NMLS 103035) offers **DSCR investment-property loans nationwide**. As a broker, we compare DSCR programs from multiple lenders and can check which ones accept short-term rental income for your property, and how they count it.
 
-**Call [(833) 457-6500](tel:+18334576500)** or visit **[www.cfcdscr.com](https://www.cfcdscr.com/)**.
+**Call [(833) 457-6500](tel:+18334576500)** or see our **[DSCR loan details](https://www.cfcdscr.com/dscr-loans)**.
 
 ## About Coastal Funding Corporation
 

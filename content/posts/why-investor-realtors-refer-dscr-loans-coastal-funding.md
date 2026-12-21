@@ -56,7 +56,7 @@ LLC documents also take time. Our [DSCR loan for an LLC](/posts/dscr-loan-llc/) 
 
 ## How Can a Realtor Start a Referral?
 
-1. Call **(833) 457-6500** or send the investor to [www.cfcdscr.com](https://www.cfcdscr.com/).
+1. Call **(833) 457-6500** or send the investor to [our DSCR loan details](https://www.cfcdscr.com/dscr-loans).
 2. Share the property type, estimated rent, target down payment, and whether the loan will be in an LLC.
 3. Flag a 1031, a short-term rental plan, or a 2- to 4-unit building at the outset.
 4. Send the contract, leases, and entity documents as soon as they are available.
@@ -87,7 +87,7 @@ Call (833) 457-6500 or send the investor to www.cfcdscr.com so a preapproval can
 
 ## Refer an Investor to Our DSCR Team
 
-Call Coastal Funding Corporation at **[(833) 457-6500](tel:+18334576500)**, 9 a.m. to 9 p.m., seven days a week, or visit **[www.cfcdscr.com](https://www.cfcdscr.com/)**. We'll review the property, compare DSCR programs from multiple lenders, and stay in touch with you through closing.
+Call Coastal Funding Corporation at **[(833) 457-6500](tel:+18334576500)**, 9 a.m. to 9 p.m., seven days a week, or see our **[DSCR loan details](https://www.cfcdscr.com/dscr-loans)**. We'll review the property, compare DSCR programs from multiple lenders, and stay in touch with you through closing.
 
 ## About Coastal Funding Corporation
 

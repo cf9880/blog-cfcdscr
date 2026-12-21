@@ -60,7 +60,7 @@ If you are already under contract, ask whether the current date still works. If 
 
 ## What Should an Investor Do This Week?
 
-1. **Start a DSCR preapproval** at (833) 457-6500 or [www.cfcdscr.com](https://www.cfcdscr.com/).
+1. **Start a DSCR preapproval** at (833) 457-6500 or [our DSCR loan details](https://www.cfcdscr.com/dscr-loans).
 2. **Share the property type, estimated rent, down payment, and entity plan.**
 3. **If a 1031 clock is running, say so first.**
 4. **Order insurance and gather leases or rental records now.**
@@ -94,7 +94,7 @@ Call Coastal Funding at (833) 457-6500, 9 a.m. to 9 p.m., seven days a week, or 
 
 ## Start a Year-End DSCR Preapproval
 
-Call Coastal Funding Corporation at **[(833) 457-6500](tel:+18334576500)**, 9 a.m. to 9 p.m., seven days a week, or visit **[www.cfcdscr.com](https://www.cfcdscr.com/)**. We'll compare DSCR programs from multiple lenders and help you map a closing date that fits a typical 30- to 45-day timeline.
+Call Coastal Funding Corporation at **[(833) 457-6500](tel:+18334576500)**, 9 a.m. to 9 p.m., seven days a week, or see our **[DSCR loan details](https://www.cfcdscr.com/dscr-loans)**. We'll compare DSCR programs from multiple lenders and help you map a closing date that fits a typical 30- to 45-day timeline.
 
 ## About Coastal Funding Corporation
 

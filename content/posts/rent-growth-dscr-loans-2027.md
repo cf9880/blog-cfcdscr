@@ -127,7 +127,7 @@ Only if the market supports it. With vacancy near 6.9% and many properties offer
 
 ## Run Your DSCR Numbers With Coastal Funding
 
-Want to see how today's rents affect your next purchase or refinance? Call **(833) 457-6500** or visit [www.cfcdscr.com](https://www.cfcdscr.com/). Coastal Funding compares DSCR loan options from multiple lenders for investment properties nationwide, including single-family, 2-4 unit, short-term and mid-term rentals.
+Want to see how today's rents affect your next purchase or refinance? Call **(833) 457-6500** or see our [DSCR loan details](https://www.cfcdscr.com/dscr-loans). Coastal Funding compares DSCR loan options from multiple lenders for investment properties nationwide, including single-family, 2-4 unit, short-term and mid-term rentals.
 
 **About Coastal Funding Corporation:** Coastal Funding Corporation (NMLS 103035) is a mortgage broker headquartered at 534 S. Navy Blvd, Pensacola, FL 32507, offering DSCR investment-property loans nationwide.
 

@@ -129,7 +129,7 @@ A blanket loan is one loan secured by several properties. It can simplify manage
 
 ## Keep Your Portfolio Growing With Coastal Funding
 
-Close to the 10-property limit or planning your next purchases for 2027? Call Coastal Funding Corporation at **(833) 457-6500** or visit [www.cfcdscr.com](https://www.cfcdscr.com). We compare DSCR loan options from multiple lenders for investors nationwide.
+Close to the 10-property limit or planning your next purchases for 2027? Call Coastal Funding Corporation at **(833) 457-6500** or see our [DSCR loan details](https://www.cfcdscr.com/dscr-loans). We compare DSCR loan options from multiple lenders for investors nationwide.
 
 **About Coastal Funding Corporation:** Coastal Funding Corporation (NMLS 103035) is a mortgage broker headquartered at 534 S. Navy Blvd, Pensacola, FL 32507, offering DSCR investment-property loans nationwide.
 

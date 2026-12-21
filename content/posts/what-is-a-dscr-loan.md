@@ -121,7 +121,7 @@ Many DSCR lenders allow you to close in an LLC or other entity, usually with a p
 
 ## Talk With Coastal Funding About DSCR Loans
 
-Wondering how your next rental would score? Coastal Funding Corporation compares DSCR loan options from multiple lenders for investors nationwide. Call **(833) 457-6500** or visit [www.cfcdscr.com](https://www.cfcdscr.com/) to talk through your deal.
+Wondering how your next rental would score? Coastal Funding Corporation compares DSCR loan options from multiple lenders for investors nationwide. Call **(833) 457-6500** or see our [DSCR loan details](https://www.cfcdscr.com/dscr-loans) to talk through your deal.
 
 **About Coastal Funding Corporation:** Coastal Funding Corporation (NMLS 103035) is a mortgage broker headquartered at 534 S. Navy Blvd, Pensacola, FL 32507, offering DSCR investment-property loans nationwide.
 

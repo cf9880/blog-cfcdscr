@@ -116,7 +116,7 @@ Before you refinance, check your prepayment penalty and run the break-even: clos
 
 ## Talk to a DSCR loan specialist
 
-Call **(833) 457-6500** or visit [www.cfcdscr.com](https://www.cfcdscr.com/) to compare DSCR programs from multiple lenders, run your ratio, or review a refinance. Have an investor question? Ask us anytime.
+Call **(833) 457-6500** or see our [DSCR loan details](https://www.cfcdscr.com/dscr-loans) to compare DSCR programs from multiple lenders, run your ratio, or review a refinance. Have an investor question? Ask us anytime.
 
 Coastal Funding Corporation (NMLS 103035) is a mortgage broker that offers DSCR investment-property loans nationwide. We compare options from multiple wholesale lenders so investors can find a DSCR program that fits the property and the plan.
 

@@ -133,7 +133,7 @@ Possibly, but a transfer can trigger the due-on-sale clause in your mortgage. As
 
 ## Talk With Our DSCR Team
 
-Call Coastal Funding Corporation at **(833) 457-6500**, 9 a.m. to 9 p.m., seven days a week, or visit [www.cfcdscr.com](https://www.cfcdscr.com/). We offer DSCR loans in 40+ states and can compare LLC-friendly programs from multiple lenders.
+Call Coastal Funding Corporation at **(833) 457-6500**, 9 a.m. to 9 p.m., seven days a week, or see our [DSCR loan details](https://www.cfcdscr.com/dscr-loans). We offer DSCR loans in 40+ states and can compare LLC-friendly programs from multiple lenders.
 
 ## About Coastal Funding Corporation
 

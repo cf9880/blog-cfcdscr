@@ -106,7 +106,7 @@ Most DSCR loans qualify on the property's rental income instead of personal inco
 
 ## Get a Credit-Smart Start on Your Next Rental
 
-Call **(833) 457-6500** or visit [www.cfcdscr.com](https://www.cfcdscr.com/) to talk through your next deal. Coastal Funding compares DSCR loan options from multiple lenders for investors nationwide, keeps the application simple with no personal income documents on most DSCR programs, and works to close on your timeline.
+Call **(833) 457-6500** or see our [DSCR loan details](https://www.cfcdscr.com/dscr-loans) to talk through your next deal. Coastal Funding compares DSCR loan options from multiple lenders for investors nationwide, keeps the application simple with no personal income documents on most DSCR programs, and works to close on your timeline.
 
 **About Coastal Funding Corporation:** Coastal Funding Corporation (NMLS 103035) is a mortgage broker headquartered at 534 S. Navy Blvd, Pensacola, FL 32507, offering DSCR investment-property loans nationwide.
 

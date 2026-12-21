@@ -150,7 +150,7 @@ Often, yes, though some lenders ask first-time investors for higher credit score
 
 Coastal Funding Corporation (NMLS 103035) offers **DSCR investment-property loans nationwide**. As a broker, we compare guidelines from multiple lenders to match your credit, down payment, and property with a DSCR program that fits.
 
-**Call [(833) 457-6500](tel:+18334576500)** or visit **[www.cfcdscr.com](https://www.cfcdscr.com/)**.
+**Call [(833) 457-6500](tel:+18334576500)** or see our **[DSCR loan details](https://www.cfcdscr.com/dscr-loans)**.
 
 ## About Coastal Funding Corporation
 

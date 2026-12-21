@@ -22,6 +22,6 @@ Welcome to the Coastal Funding DSCR Blog. This blog is all about **DSCR loans**:
 
 ## Talk to us
 
-Coastal Funding Corporation (NMLS 103035) offers DSCR investment-property loans nationwide. Call **[(833) 457-6500](tel:+18334576500)** or visit **[www.cfcdscr.com](https://www.cfcdscr.com/)**.
+Coastal Funding Corporation (NMLS 103035) offers DSCR investment-property loans nationwide. Call **[(833) 457-6500](tel:+18334576500)** or see our **[DSCR loan details](https://www.cfcdscr.com/dscr-loans)**.
 
 *Coastal Funding Corporation | NMLS 103035. General information only, not a quote or offer of credit from Coastal Funding Corporation.*

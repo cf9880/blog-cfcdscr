@@ -105,7 +105,7 @@ Rates affect all three. Freddie Mac's 30-year conventional average eased slightl
 
 Coastal Funding Corporation (NMLS 103035) is a mortgage broker that offers **DSCR investment-property loans nationwide**. We'll look at your properties, your goals, and your documents, and help you see whether DSCR is the right fit.
 
-**Call [(833) 457-6500](tel:+18334576500)** or visit **[www.cfcdscr.com](https://www.cfcdscr.com/)**.
+**Call [(833) 457-6500](tel:+18334576500)** or see our **[DSCR loan details](https://www.cfcdscr.com/dscr-loans)**.
 
 ## About Coastal Funding Corporation
 

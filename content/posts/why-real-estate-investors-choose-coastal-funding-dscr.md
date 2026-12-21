@@ -32,7 +32,7 @@ If you are adding a rental, refinancing a property you already hold, or planning
 - **Typical industry ranges** include a credit score of about 620 to 700+, 20% to 25% down, a DSCR near 1.0 or higher, and several months of reserves. Exact rules vary by lender.
 - **Entity loans are common.** Many programs allow an LLC, usually with a personal guarantee.
 - **Property types** often include single-family homes, townhomes, 2- to 4-unit buildings, and many condos.
-- **Call (833) 457-6500**, 9 a.m. to 9 p.m., seven days a week, or visit [www.cfcdscr.com](https://www.cfcdscr.com/).
+- **Call (833) 457-6500**, 9 a.m. to 9 p.m., seven days a week, or see our [DSCR loan details](https://www.cfcdscr.com/dscr-loans).
 
 ## What Problem Does a DSCR Loan Solve?
 
@@ -92,7 +92,7 @@ Coastal Funding Corporation (NMLS 103035) offers DSCR investment-property loans 
 
 ## Compare DSCR Programs Nationwide
 
-Call Coastal Funding Corporation at **[(833) 457-6500](tel:+18334576500)**, 9 a.m. to 9 p.m., seven days a week, or visit **[www.cfcdscr.com](https://www.cfcdscr.com/)**. We'll compare DSCR options from multiple lenders for the property and the state you have in mind.
+Call Coastal Funding Corporation at **[(833) 457-6500](tel:+18334576500)**, 9 a.m. to 9 p.m., seven days a week, or see our **[DSCR loan details](https://www.cfcdscr.com/dscr-loans)**. We'll compare DSCR options from multiple lenders for the property and the state you have in mind.
 
 ## About Coastal Funding Corporation
 

@@ -96,7 +96,7 @@ No. DSCR loans are for business-purpose investment properties only, not owner-oc
 
 ## Run the DSCR Numbers on Your Next Rental
 
-Have a Section 8 rental in mind? Call Coastal Funding Corporation (NMLS 103035) at (833) 457-6500 or visit [www.cfcdscr.com](https://www.cfcdscr.com). We compare DSCR loan options from multiple lenders for investors nationwide.
+Have a Section 8 rental in mind? Call Coastal Funding Corporation (NMLS 103035) at (833) 457-6500 or see our [DSCR loan details](https://www.cfcdscr.com/dscr-loans). We compare DSCR loan options from multiple lenders for investors nationwide.
 
 **About Coastal Funding Corporation:** Coastal Funding Corporation (NMLS 103035) is a mortgage broker headquartered at 534 S. Navy Blvd, Pensacola, FL 32507, offering DSCR investment-property loans nationwide.
 

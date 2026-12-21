@@ -134,7 +134,7 @@ If you paid $600 or more of mortgage interest on a rental property to one lender
 
 ## Planning Your Next Rental for 2027?
 
-Coastal Funding compares DSCR loan options from multiple lenders for investors nationwide, whether you're buying, refinancing, or borrowing through an LLC. Call **(833) 457-6500** or visit [www.cfcdscr.com](https://www.cfcdscr.com/) to talk through your next deal.
+Coastal Funding compares DSCR loan options from multiple lenders for investors nationwide, whether you're buying, refinancing, or borrowing through an LLC. Call **(833) 457-6500** or see our [DSCR loan details](https://www.cfcdscr.com/dscr-loans) to talk through your next deal.
 
 **About Coastal Funding Corporation:** Coastal Funding Corporation (NMLS 103035) is a mortgage broker headquartered at 534 S. Navy Blvd, Pensacola, FL 32507, offering DSCR investment-property loans nationwide.
 

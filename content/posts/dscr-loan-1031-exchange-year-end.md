@@ -121,7 +121,7 @@ It varies by lender, appraisal, and title. Starting the loan before your sale cl
 
 ## Start Your DSCR Exchange Financing Early
 
-Call Coastal Funding Corporation at **[(833) 457-6500](tel:+18334576500)** or visit **[www.cfcdscr.com](https://www.cfcdscr.com/)** to compare DSCR options from multiple lenders. We're available 9 a.m. to 9 p.m., seven days a week, and lend on investment properties nationwide.
+Call Coastal Funding Corporation at **[(833) 457-6500](tel:+18334576500)** or see our **[DSCR loan details](https://www.cfcdscr.com/dscr-loans)** to compare DSCR options from multiple lenders. We're available 9 a.m. to 9 p.m., seven days a week, and lend on investment properties nationwide.
 
 ## About Coastal Funding Corporation
 
